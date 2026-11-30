@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Delon</title>
+</head>
+<body>
+<script>
+  const videos = [
+    "https://www.youtube.com/watch?v=vl1Qd4kMlao",
+    "https://www.youtube.com/watch?v=maHLIPMqxkE",
+    "https://youtu.be/VIDEO_ID_3",
+    "https://youtu.be/VIDEO_ID_4",
+    "https://youtu.be/VIDEO_ID_5",
+    "https://youtu.be/VIDEO_ID_6",
+    "https://youtu.be/VIDEO_ID_7",
+    "https://youtu.be/VIDEO_ID_8",
+    "https://youtu.be/VIDEO_ID_9",
+    "https://youtu.be/VIDEO_ID_10"
+  ];
+
+  const randomIndex = Math.floor(Math.random() * videos.length);
+  window.location.replace(videos[randomIndex]);
+</script>
+</body>
+</html>

@@ -1,12 +1,17 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
   <title>Daniel Delon</title>
 </head>
+
 <body>
+
 <script>
+  // Lista videoclipurilor, în ordinea dorită
   const videos = [
     "https://www.youtube.com/watch?v=vl1Qd4kMlao",
     "https://www.youtube.com/watch?v=UOug_L9G1F8",
@@ -17,9 +22,19 @@
     "https://music.youtube.com/watch?v=fMF5rS2eOCM"
   ];
 
-  const randomIndex = Math.floor(Math.random() * videos.length);
+  // Citim contorul salvat pe dispozitiv
+  let count = Number(localStorage.getItem("danielScanCount")) || 0;
 
-  window.location.replace(videos[randomIndex]);
+  // Selectăm videoclipul următor
+  const videoIndex = count % videos.length;
+
+  // Salvăm următoarea poziție înainte de redirecționare
+  localStorage.setItem("danielScanCount", count + 1);
+
+  // Deschidem videoclipul selectat
+  window.location.replace(videos[videoIndex]);
+
 </script>
+
 </body>
 </html>
